@@ -1,0 +1,41 @@
+
+expression14.png
+size: 329,182
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+face
+  rotate: false
+  xy: 2, 2
+  size: 178, 178
+  orig: 178, 178
+  offset: 0, 0
+  index: -1
+q0001
+  rotate: true
+  xy: 299, 106
+  size: 74, 20
+  orig: 74, 21
+  offset: 0, 1
+  index: -1
+q0004
+  rotate: true
+  xy: 299, 31
+  size: 73, 17
+  orig: 74, 21
+  offset: 1, 1
+  index: -1
+q0007
+  rotate: true
+  xy: 318, 30
+  size: 74, 9
+  orig: 74, 21
+  offset: 0, 1
+  index: -1
+w0045
+  rotate: true
+  xy: 182, 4
+  size: 176, 115
+  orig: 176, 115
+  offset: 0, 0
+  index: -1

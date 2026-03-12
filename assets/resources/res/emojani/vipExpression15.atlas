@@ -1,0 +1,55 @@
+
+vipExpression15.png
+size: 1185,304
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+vipExpression0100
+  rotate: false
+  xy: 2, 2
+  size: 167, 300
+  orig: 167, 300
+  offset: 0, 0
+  index: -1
+vipExpression0101
+  rotate: false
+  xy: 171, 4
+  size: 167, 298
+  orig: 167, 300
+  offset: 0, 0
+  index: -1
+vipExpression0102
+  rotate: false
+  xy: 340, 13
+  size: 167, 289
+  orig: 167, 300
+  offset: 0, 0
+  index: -1
+vipExpression0103
+  rotate: false
+  xy: 509, 15
+  size: 167, 287
+  orig: 167, 300
+  offset: 0, 0
+  index: -1
+vipExpression0104
+  rotate: false
+  xy: 678, 18
+  size: 167, 284
+  orig: 167, 300
+  offset: 0, 0
+  index: -1
+vipExpression0105
+  rotate: false
+  xy: 847, 22
+  size: 167, 280
+  orig: 167, 300
+  offset: 0, 0
+  index: -1
+vipExpression0106
+  rotate: false
+  xy: 1016, 22
+  size: 167, 280
+  orig: 167, 300
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,13 @@
+{
+  "ver": "1.2.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "7e376484-1a7e-42ce-a890-42885efc47b7",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "bundleName": "CommonRes",
+    "priority": 10,
+    "bundleFilterConfig": []
+  }
+}

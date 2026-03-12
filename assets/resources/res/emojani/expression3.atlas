@@ -1,0 +1,48 @@
+
+expression3.png
+size: 336,189
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fa0001
+  rotate: false
+  xy: 2, 2
+  size: 185, 185
+  orig: 185, 185
+  offset: 0, 0
+  index: -1
+sh0001
+  rotate: true
+  xy: 189, 12
+  size: 175, 46
+  orig: 175, 47
+  offset: 0, 0
+  index: -1
+y
+  rotate: false
+  xy: 237, 12
+  size: 61, 21
+  orig: 61, 21
+  offset: 0, 0
+  index: -1
+z000111
+  rotate: false
+  xy: 189, 2
+  size: 28, 8
+  orig: 28, 8
+  offset: 0, 0
+  index: -1
+z0008
+  rotate: true
+  xy: 305, 87
+  size: 100, 29
+  orig: 100, 29
+  offset: 0, 0
+  index: -1
+z0009
+  rotate: true
+  xy: 237, 35
+  size: 152, 66
+  orig: 152, 92
+  offset: 0, 26
+  index: -1

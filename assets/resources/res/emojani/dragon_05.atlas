@@ -1,0 +1,62 @@
+
+dragon_05.png
+size: 712,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+600
+  rotate: false
+  xy: 2, 2
+  size: 140, 140
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+601
+  rotate: false
+  xy: 144, 2
+  size: 140, 140
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+607
+  rotate: false
+  xy: 144, 2
+  size: 140, 140
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+602
+  rotate: false
+  xy: 286, 2
+  size: 140, 140
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+606
+  rotate: false
+  xy: 286, 2
+  size: 140, 140
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+603
+  rotate: false
+  xy: 428, 2
+  size: 140, 140
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+605
+  rotate: false
+  xy: 428, 2
+  size: 140, 140
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+604
+  rotate: false
+  xy: 570, 2
+  size: 140, 140
+  orig: 140, 140
+  offset: 0, 0
+  index: -1

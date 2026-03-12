@@ -1,0 +1,48 @@
+
+expression6.png
+size: 408,150
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2
+  rotate: true
+  xy: 304, 68
+  size: 80, 72
+  orig: 80, 72
+  offset: 0, 0
+  index: -1
+f0001
+  rotate: true
+  xy: 2, 2
+  size: 146, 155
+  orig: 152, 161
+  offset: 3, 3
+  index: -1
+k0023
+  rotate: false
+  xy: 159, 5
+  size: 143, 143
+  orig: 149, 158
+  offset: 3, 12
+  index: -1
+l0023
+  rotate: false
+  xy: 304, 13
+  size: 102, 53
+  orig: 102, 53
+  offset: 0, 0
+  index: -1
+o
+  rotate: true
+  xy: 378, 80
+  size: 37, 7
+  orig: 37, 7
+  offset: 0, 0
+  index: -1
+y0001
+  rotate: true
+  xy: 378, 119
+  size: 29, 11
+  orig: 29, 11
+  offset: 0, 0
+  index: -1

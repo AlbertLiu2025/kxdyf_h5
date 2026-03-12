@@ -1,0 +1,41 @@
+
+vipExpression13.png
+size: 1063,303
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+vipExpression0100
+  rotate: false
+  xy: 446, 2
+  size: 218, 299
+  orig: 264, 299
+  offset: 0, 0
+  index: -1
+vipExpression0101
+  rotate: false
+  xy: 886, 2
+  size: 175, 299
+  orig: 264, 299
+  offset: 43, 0
+  index: -1
+vipExpression0102
+  rotate: false
+  xy: 2, 2
+  size: 221, 299
+  orig: 264, 299
+  offset: 43, 0
+  index: -1
+vipExpression0103
+  rotate: false
+  xy: 225, 2
+  size: 219, 299
+  orig: 264, 299
+  offset: 43, 0
+  index: -1
+vipExpression0104
+  rotate: false
+  xy: 666, 2
+  size: 218, 299
+  orig: 264, 299
+  offset: 43, 0
+  index: -1

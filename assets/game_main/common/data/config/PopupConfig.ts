@@ -1,0 +1,107 @@
+import { PrefabId } from "./PrefabConfig";
+
+export enum PopupId {
+    TEST,
+    LOGIN_MAIN,
+    LOGIN_PHONE_EMAIL,
+    REGISTER,
+    FORGETWIN,
+    REGISTER_SUCCESS,
+    ADD_APP_TO_DESK,
+    FIND_PASSWORD,
+    LOGIN_GAME_SERVICE,
+    TEXAS_BUY_IN,
+    // CARD_TYPE_POP,
+    // XCRASH_DETAIL_POP,
+    // XCRASH_KEYBOARD_POP,
+    // XCRASH_RULE_POP,
+    TEXAS_PROFIT,
+    TEXAS_ALL_PROFIT,
+    TOAST,
+    ALERT,
+    LOADING,
+    LOADINGErr,
+    CHAT_POP,
+    HEAD_ICON,
+    SHOP_POP,
+    PAYMENT_BY_CARD,
+    PAYMENT_HISTORY,
+    PAYMENT_RESULT,
+    PAYMENT_WITH_BANK,
+    PAYMENT_THIRD_TIPS,
+
+
+    TEXAS_HISTORY_SUMMARY,
+    TEXAS_HISTORY_DETAIL,
+
+    PROFILE_IN_HALL, // 个人信息弹框
+    PROFILE_IN_GAME, // 个人信息弹框
+
+    MATCH_TYPE_LIST,
+    MATCH_REWARD_RANK,//比赛场主界面
+    MATCH_REPORT,//赛报
+    MATCH_DETAIL,
+    MATCH_OVER_RANK,
+    MATCH_REVIVE,
+    MATCH_GAME_RECORD_LIST,
+    MATCH_JOIN_WAITING,
+    MATCH_INFO_PANNEL,
+    MATCH_ROOM_CHAT,
+    MY_USER_WIN,
+    MY_MATCH_WIN,
+    MY_RECORDED_DETAIL_WIN,
+    MATCH_PROCESS_INFO,
+
+    MATCH_PROMOTE_WAITING,//晋级等待页面
+}
+
+
+//路径PrefabId 和 bundleName
+export let PopupInfo= {
+    [PopupId.TEST]:[PrefabId.TEST,'tests'],
+    [PopupId.LOGIN_MAIN]:[PrefabId.LOGIN_MAIN],
+    [PopupId.LOGIN_PHONE_EMAIL]:[PrefabId.LOGIN_PHONE_EMAIL],
+    [PopupId.REGISTER]:[PrefabId.REGISTER],
+    [PopupId.FORGETWIN]:[PrefabId.FORGETWIN],
+    [PopupId.LOGIN_GAME_SERVICE]:[PrefabId.LOGIN_GAME_SERVICE],
+    [PopupId.REGISTER_SUCCESS]:[PrefabId.REGISTER_SUCCESS],
+    [PopupId.ADD_APP_TO_DESK]:[PrefabId.ADD_APP_TO_DESK],
+    [PopupId.FIND_PASSWORD]:[PrefabId.FIND_PASSWORD],
+    [PopupId.TEXAS_BUY_IN]:[PrefabId.TEXAS_BUY_IN,'texas'],
+    // [PopupId.CARD_TYPE_POP]:[PrefabId.CARD_TYPE_POP,'texas'],
+    // [PopupId.XCRASH_DETAIL_POP]:[PrefabId.XCRASH_DETAIL_POP,'xcrash'],
+    // [PopupId.XCRASH_KEYBOARD_POP]:[PrefabId.XCRASH_KEYBOARD_POP,'xcrash'],
+    // [PopupId.XCRASH_RULE_POP]:[PrefabId.XCRASH_RULE_POP,'xcrash'],
+    [PopupId.TEXAS_PROFIT] : [PrefabId.TEXAS_PROFIT,'texas'],
+    [PopupId.TEXAS_ALL_PROFIT] : [PrefabId.TEXAS_ALL_PROFIT,'texas'],
+    [PopupId.CHAT_POP] : [PrefabId.CHAT_POP],
+    [PopupId.SHOP_POP] : [PrefabId.SHOP_POP],
+    [PopupId.PAYMENT_BY_CARD] : [PrefabId.PAYMENT_BY_CARD],
+    [PopupId.PAYMENT_HISTORY] : [PrefabId.PAYMENT_HISTORY],
+    [PopupId.PAYMENT_RESULT] : [PrefabId.PAYMENT_RESULT],
+    [PopupId.PAYMENT_WITH_BANK] : [PrefabId.PAYMENT_WITH_BANK],
+    [PopupId.PAYMENT_THIRD_TIPS] : [PrefabId.PAYMENT_THIRD_TIPS],
+
+    [PopupId.TEXAS_HISTORY_SUMMARY]: [PrefabId.TEXAS_HISTORY_SUMMARY, 'texas'],
+    [PopupId.TEXAS_HISTORY_DETAIL]: [PrefabId.TEXAS_HISTORY_DETAIL, 'texas'],
+
+    [PopupId.PROFILE_IN_HALL]: [PrefabId.PROFILE_IN_HALL],
+    [PopupId.PROFILE_IN_GAME]: [PrefabId.PROFILE_IN_GAME],
+    [PopupId.MATCH_TYPE_LIST]: [PrefabId.MATCH_TYPE_LIST],
+    [PopupId.MATCH_REWARD_RANK]: [PrefabId.MATCH_REWARD_RANK],
+    [PopupId.MATCH_REPORT]: [PrefabId.MATCH_REPORT],
+    [PopupId.MATCH_DETAIL]: [PrefabId.MATCH_DETAIL],
+    [PopupId.MATCH_OVER_RANK]: [PrefabId.MATCH_OVER_RANK],
+    [PopupId.MATCH_REVIVE]: [PrefabId.MATCH_REVIVE],
+    [PopupId.MATCH_GAME_RECORD_LIST]: [PrefabId.MATCH_GAME_RECORD_LIST],
+    [PopupId.MATCH_JOIN_WAITING]: [PrefabId.MATCH_JOIN_WAITING],
+    [PopupId.MATCH_INFO_PANNEL]: [PrefabId.MATCH_INFO_PANNEL],
+    [PopupId.MATCH_ROOM_CHAT]: [PrefabId.MATCH_ROOM_CHAT],
+    
+    [PopupId.MY_USER_WIN]: [PrefabId.MY_USER_WIN],
+    [PopupId.MY_MATCH_WIN]: [PrefabId.MY_MATCH_WIN],
+    [PopupId.MY_RECORDED_DETAIL_WIN]: [PrefabId.MY_RECORDED_DETAIL_WIN],
+    [PopupId.MATCH_PROCESS_INFO]: [PrefabId.MATCH_PROCESS_INFO],
+    
+    [PopupId.MATCH_PROMOTE_WAITING]: [PrefabId.MATCH_PROMOTE_WAITING],
+}

@@ -1,0 +1,27 @@
+
+expression1.png
+size: 496,190
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10001
+  rotate: false
+  xy: 190, 3
+  size: 151, 185
+  orig: 151, 192
+  offset: 0, 4
+  index: -1
+10003
+  rotate: false
+  xy: 343, 3
+  size: 151, 185
+  orig: 151, 192
+  offset: 0, 7
+  index: -1
+f0001
+  rotate: false
+  xy: 2, 2
+  size: 186, 186
+  orig: 186, 186
+  offset: 0, 0
+  index: -1

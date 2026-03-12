@@ -1,0 +1,21 @@
+info face="face" size=100
+common lineHeight=100 scaleW=350 scaleH=304 pages=1
+page id=0 file="poolfont.png"
+chars count=17
+char id=36 x=183 y=204 width=52 height=100 xoffset=0 yoffset=0 xadvance=52 page=0 chnl=15
+char id=44 x=322 y=102 width=25 height=100 xoffset=0 yoffset=0 xadvance=25 page=0 chnl=15
+char id=46 x=322 y=0 width=28 height=100 xoffset=0 yoffset=0 xadvance=28 page=0 chnl=15
+char id=48 x=200 y=0 width=59 height=100 xoffset=0 yoffset=0 xadvance=59 page=0 chnl=15
+char id=49 x=0 y=102 width=59 height=100 xoffset=0 yoffset=0 xadvance=59 page=0 chnl=15
+char id=50 x=61 y=102 width=59 height=100 xoffset=0 yoffset=0 xadvance=59 page=0 chnl=15
+char id=51 x=122 y=102 width=59 height=100 xoffset=0 yoffset=0 xadvance=59 page=0 chnl=15
+char id=52 x=183 y=102 width=59 height=100 xoffset=0 yoffset=0 xadvance=59 page=0 chnl=15
+char id=53 x=261 y=0 width=59 height=100 xoffset=0 yoffset=0 xadvance=59 page=0 chnl=15
+char id=54 x=261 y=102 width=59 height=100 xoffset=0 yoffset=0 xadvance=59 page=0 chnl=15
+char id=55 x=0 y=204 width=59 height=100 xoffset=0 yoffset=0 xadvance=59 page=0 chnl=15
+char id=56 x=61 y=204 width=59 height=100 xoffset=0 yoffset=0 xadvance=59 page=0 chnl=15
+char id=57 x=122 y=204 width=59 height=100 xoffset=0 yoffset=0 xadvance=59 page=0 chnl=15
+char id=20740 x=0 y=0 width=99 height=100 xoffset=0 yoffset=0 xadvance=99 page=0 chnl=15
+char id=21517 x=237 y=204 width=49 height=100 xoffset=0 yoffset=0 xadvance=49 page=0 chnl=15
+char id=32317 x=288 y=204 width=32 height=100 xoffset=0 yoffset=0 xadvance=32 page=0 chnl=15
+char id=33836 x=101 y=0 width=97 height=99 xoffset=0 yoffset=0 xadvance=97 page=0 chnl=15

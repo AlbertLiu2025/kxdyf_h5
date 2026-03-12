@@ -1,0 +1,97 @@
+
+ani_pmz_dice.png
+size: 1645,133
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10
+  rotate: false
+  xy: 1361, 2
+  size: 118, 129
+  orig: 129, 135
+  offset: 2, 0
+  index: -1
+11
+  rotate: false
+  xy: 1119, 2
+  size: 119, 129
+  orig: 129, 135
+  offset: 2, 0
+  index: -1
+12
+  rotate: false
+  xy: 1240, 2
+  size: 119, 129
+  orig: 129, 135
+  offset: 2, 0
+  index: -1
+16
+  rotate: true
+  xy: 2, 2
+  size: 129, 124
+  orig: 129, 135
+  offset: 0, 2
+  index: -1
+17
+  rotate: true
+  xy: 128, 2
+  size: 129, 124
+  orig: 129, 135
+  offset: 0, 2
+  index: -1
+18
+  rotate: true
+  xy: 254, 2
+  size: 129, 124
+  orig: 129, 135
+  offset: 0, 2
+  index: -1
+22
+  rotate: true
+  xy: 380, 2
+  size: 129, 122
+  orig: 129, 135
+  offset: 0, 3
+  index: -1
+23
+  rotate: true
+  xy: 873, 2
+  size: 129, 121
+  orig: 129, 135
+  offset: 0, 3
+  index: -1
+24
+  rotate: true
+  xy: 996, 2
+  size: 129, 121
+  orig: 129, 135
+  offset: 0, 3
+  index: -1
+4
+  rotate: false
+  xy: 504, 2
+  size: 121, 129
+  orig: 129, 135
+  offset: 5, 0
+  index: -1
+5
+  rotate: false
+  xy: 627, 2
+  size: 121, 129
+  orig: 129, 135
+  offset: 5, 0
+  index: -1
+6
+  rotate: false
+  xy: 750, 2
+  size: 121, 129
+  orig: 129, 135
+  offset: 5, 0
+  index: -1
+yy
+  rotate: false
+  xy: 1481, 29
+  size: 162, 102
+  orig: 166, 108
+  offset: 2, 3
+  index: -1

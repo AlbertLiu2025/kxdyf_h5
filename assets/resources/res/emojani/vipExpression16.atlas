@@ -1,0 +1,83 @@
+
+vipExpression16.png
+size: 1866,307
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+vipExpression0100
+  rotate: false
+  xy: 512, 6
+  size: 168, 299
+  orig: 168, 303
+  offset: 0, 0
+  index: -1
+vipExpression0101
+  rotate: false
+  xy: 1362, 6
+  size: 166, 299
+  orig: 168, 303
+  offset: 1, 0
+  index: -1
+vipExpression0102
+  rotate: false
+  xy: 1530, 7
+  size: 166, 298
+  orig: 168, 303
+  offset: 1, 0
+  index: -1
+vipExpression0103
+  rotate: false
+  xy: 1698, 7
+  size: 166, 298
+  orig: 168, 303
+  offset: 1, 0
+  index: -1
+vipExpression0104
+  rotate: false
+  xy: 1192, 7
+  size: 168, 298
+  orig: 168, 303
+  offset: 0, 0
+  index: -1
+vipExpression0105
+  rotate: false
+  xy: 2, 2
+  size: 168, 303
+  orig: 168, 303
+  offset: 0, 0
+  index: -1
+vipExpression0106
+  rotate: false
+  xy: 172, 4
+  size: 168, 301
+  orig: 168, 303
+  offset: 0, 0
+  index: -1
+vipExpression0107
+  rotate: false
+  xy: 682, 6
+  size: 168, 299
+  orig: 168, 303
+  offset: 0, 0
+  index: -1
+vipExpression0108
+  rotate: false
+  xy: 852, 6
+  size: 168, 299
+  orig: 168, 303
+  offset: 0, 0
+  index: -1
+vipExpression0109
+  rotate: false
+  xy: 1022, 6
+  size: 168, 299
+  orig: 168, 303
+  offset: 0, 0
+  index: -1
+vipExpression0110
+  rotate: false
+  xy: 342, 6
+  size: 168, 299
+  orig: 168, 303
+  offset: 0, 0
+  index: -1

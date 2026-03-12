@@ -1,0 +1,48 @@
+
+dragon_07.png
+size: 853,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+800
+  rotate: false
+  xy: 2, 2
+  size: 140, 140
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+801
+  rotate: false
+  xy: 144, 2
+  size: 140, 140
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+802
+  rotate: false
+  xy: 286, 2
+  size: 140, 140
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+803
+  rotate: false
+  xy: 428, 2
+  size: 140, 140
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+804
+  rotate: false
+  xy: 570, 2
+  size: 140, 140
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+805
+  rotate: false
+  xy: 712, 2
+  size: 139, 140
+  orig: 140, 140
+  offset: 1, 0
+  index: -1

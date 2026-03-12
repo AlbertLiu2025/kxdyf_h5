@@ -1,0 +1,174 @@
+
+expression8.png
+size: 1019,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10013
+  rotate: true
+  xy: 143, 13
+  size: 56, 55
+  orig: 56, 55
+  offset: 0, 0
+  index: -1
+FA0001
+  rotate: false
+  xy: 2, 71
+  size: 195, 196
+  orig: 195, 196
+  offset: 0, 0
+  index: -1
+V0008
+  rotate: true
+  xy: 16, 9
+  size: 60, 31
+  orig: 140, 131
+  offset: 32, 25
+  index: -1
+V0010
+  rotate: true
+  xy: 964, 38
+  size: 68, 37
+  orig: 140, 131
+  offset: 29, 24
+  index: -1
+V0012
+  rotate: true
+  xy: 969, 108
+  size: 75, 42
+  orig: 140, 131
+  offset: 26, 24
+  index: -1
+V0014
+  rotate: true
+  xy: 969, 185
+  size: 82, 48
+  orig: 140, 131
+  offset: 24, 23
+  index: -1
+V0016
+  rotate: false
+  xy: 49, 10
+  size: 92, 59
+  orig: 140, 131
+  offset: 19, 22
+  index: -1
+V0018
+  rotate: false
+  xy: 855, 18
+  size: 99, 72
+  orig: 140, 131
+  offset: 15, 22
+  index: -1
+V0020
+  rotate: false
+  xy: 855, 92
+  size: 107, 82
+  orig: 140, 131
+  offset: 10, 22
+  index: -1
+V0022
+  rotate: false
+  xy: 855, 176
+  size: 112, 91
+  orig: 140, 131
+  offset: 7, 22
+  index: -1
+V0024
+  rotate: true
+  xy: 754, 27
+  size: 117, 99
+  orig: 140, 131
+  offset: 4, 21
+  index: -1
+V0026
+  rotate: true
+  xy: 749, 146
+  size: 121, 104
+  orig: 140, 131
+  offset: 2, 21
+  index: -1
+V0028
+  rotate: true
+  xy: 644, 18
+  size: 123, 108
+  orig: 140, 131
+  offset: 1, 21
+  index: -1
+V0030
+  rotate: true
+  xy: 200, 13
+  size: 124, 110
+  orig: 140, 131
+  offset: 0, 21
+  index: -1
+V0032
+  rotate: true
+  xy: 526, 142
+  size: 125, 109
+  orig: 140, 131
+  offset: 0, 21
+  index: -1
+V0034
+  rotate: true
+  xy: 312, 10
+  size: 127, 108
+  orig: 140, 131
+  offset: 0, 21
+  index: -1
+V0036
+  rotate: true
+  xy: 308, 139
+  size: 128, 106
+  orig: 140, 131
+  offset: 0, 21
+  index: -1
+V0038
+  rotate: true
+  xy: 199, 139
+  size: 128, 107
+  orig: 140, 131
+  offset: 0, 21
+  index: -1
+V0040
+  rotate: true
+  xy: 422, 12
+  size: 126, 108
+  orig: 140, 131
+  offset: 0, 21
+  index: -1
+V0042
+  rotate: true
+  xy: 532, 16
+  size: 124, 110
+  orig: 140, 131
+  offset: 0, 21
+  index: -1
+V0044
+  rotate: true
+  xy: 416, 140
+  size: 127, 108
+  orig: 140, 131
+  offset: 0, 21
+  index: -1
+Y0001
+  rotate: false
+  xy: 143, 2
+  size: 101, 9
+  orig: 101, 9
+  offset: 0, 0
+  index: -1
+Z0042
+  rotate: true
+  xy: 637, 143
+  size: 124, 110
+  orig: 129, 110
+  offset: 0, 0
+  index: -1
+mm0001
+  rotate: true
+  xy: 2, 2
+  size: 67, 12
+  orig: 67, 12
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,153 @@
+
+expression7.png
+size: 342,878
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+f0001
+  rotate: false
+  xy: 194, 473
+  size: 146, 155
+  orig: 152, 161
+  offset: 3, 3
+  index: -1
+j0018
+  rotate: false
+  xy: 170, 2
+  size: 142, 142
+  orig: 142, 142
+  offset: 0, 0
+  index: -1
+w0019
+  rotate: false
+  xy: 2, 685
+  size: 203, 191
+  orig: 203, 191
+  offset: 0, 0
+  index: -1
+w0020
+  rotate: false
+  xy: 2, 685
+  size: 203, 191
+  orig: 203, 191
+  offset: 0, 0
+  index: -1
+w0021
+  rotate: false
+  xy: 2, 506
+  size: 190, 177
+  orig: 203, 191
+  offset: 12, 12
+  index: -1
+w0022
+  rotate: false
+  xy: 2, 506
+  size: 190, 177
+  orig: 203, 191
+  offset: 12, 12
+  index: -1
+w0023
+  rotate: false
+  xy: 2, 334
+  size: 187, 170
+  orig: 203, 191
+  offset: 6, 17
+  index: -1
+w0024
+  rotate: false
+  xy: 2, 334
+  size: 187, 170
+  orig: 203, 191
+  offset: 6, 17
+  index: -1
+w0025
+  rotate: false
+  xy: 2, 171
+  size: 175, 161
+  orig: 203, 191
+  offset: 20, 26
+  index: -1
+w0026
+  rotate: false
+  xy: 2, 171
+  size: 175, 161
+  orig: 203, 191
+  offset: 20, 26
+  index: -1
+w0027
+  rotate: true
+  xy: 179, 146
+  size: 170, 159
+  orig: 203, 191
+  offset: 23, 26
+  index: -1
+w0028
+  rotate: true
+  xy: 179, 146
+  size: 170, 159
+  orig: 203, 191
+  offset: 23, 26
+  index: -1
+w0029
+  rotate: false
+  xy: 2, 14
+  size: 166, 155
+  orig: 203, 191
+  offset: 25, 33
+  index: -1
+w0030
+  rotate: false
+  xy: 2, 14
+  size: 166, 155
+  orig: 203, 191
+  offset: 25, 33
+  index: -1
+w0031
+  rotate: true
+  xy: 191, 318
+  size: 153, 141
+  orig: 203, 191
+  offset: 30, 39
+  index: -1
+w0032
+  rotate: true
+  xy: 191, 318
+  size: 153, 141
+  orig: 203, 191
+  offset: 30, 39
+  index: -1
+w0033
+  rotate: true
+  xy: 207, 738
+  size: 138, 127
+  orig: 203, 191
+  offset: 35, 48
+  index: -1
+w0034
+  rotate: true
+  xy: 207, 738
+  size: 138, 127
+  orig: 203, 191
+  offset: 35, 48
+  index: -1
+w0035
+  rotate: false
+  xy: 207, 630
+  size: 127, 106
+  orig: 203, 191
+  offset: 41, 54
+  index: -1
+w0036
+  rotate: false
+  xy: 207, 630
+  size: 127, 106
+  orig: 203, 191
+  offset: 41, 54
+  index: -1
+y0001
+  rotate: true
+  xy: 194, 654
+  size: 29, 11
+  orig: 29, 11
+  offset: 0, 0
+  index: -1

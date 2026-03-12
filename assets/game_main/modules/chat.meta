@@ -1,0 +1,12 @@
+{
+  "ver": "1.2.0",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "0864d13f-c3e5-41bd-95f4-1928df6f3404",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "bundleName": "chat",
+    "bundleFilterConfig": []
+  }
+}

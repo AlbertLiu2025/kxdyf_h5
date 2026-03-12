@@ -1,0 +1,62 @@
+
+dragon_06.png
+size: 401,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+700
+  rotate: false
+  xy: 2, 2
+  size: 130, 137
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+701
+  rotate: false
+  xy: 2, 2
+  size: 130, 137
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+702
+  rotate: false
+  xy: 266, 3
+  size: 133, 136
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+703
+  rotate: false
+  xy: 266, 3
+  size: 133, 136
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+706
+  rotate: false
+  xy: 266, 3
+  size: 133, 136
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+707
+  rotate: false
+  xy: 266, 3
+  size: 133, 136
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+704
+  rotate: false
+  xy: 134, 2
+  size: 130, 137
+  orig: 140, 140
+  offset: 0, 0
+  index: -1
+705
+  rotate: false
+  xy: 134, 2
+  size: 130, 137
+  orig: 140, 140
+  offset: 0, 0
+  index: -1

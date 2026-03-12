@@ -1,0 +1,334 @@
+import "mahjong_common.proto";
+package mahjong;
+//登录(进桌)
+message UserLoginRoom
+{
+	optional int64 tai = 1; //台费
+	optional int64 di = 2; //
+	optional int32 mySeatId = 3;//我的座位号
+	optional int64 myMoney = 4;//我的钱
+	repeated mahjong_common.PlayerInfo players = 5; //玩家(其他)
+	optional int32 room_level = 6;//场次level
+	repeated mahjong_common.TimerInfo timerInfoList = 7;//客户端需要的定时器信息
+	optional string extendInfo = 8;//扩展字段
+	optional string version = 9;//server版本号
+	optional int32 exVersion = 10;//server sub版本号,暂时没用
+	optional int32 gameMode = 11;//游戏模式，0 普通 1血战 2血流
+}
+//游戏开始
+message GameStart
+{
+	optional int32 bankSeatId = 1; //座位号
+	optional int32 dice1 = 2; //骰子1
+	optional int32 dice2 =  3; //骰子2
+	optional int32 cardCount = 4; //麻将总数
+	optional int32 dice3 = 5; //骰子3
+	optional int32 dice4 = 6; //骰子4
+	repeated int64 moneys = 7;//各个玩家的钱(血战血流要扣除台费)
+	repeated int32 dices = 8;//扩展不固定骰子数量玩法
+}
+//手牌
+message HandCards
+{
+	repeated int32 cards = 1; //牌列表
+}
+//发牌
+message DealCardAllUsers
+{
+	repeated HandCards cardList = 1; //各家手牌
+	repeated int32 cardsCount = 2; //各个玩家的牌的数量
+}
+//发牌
+message DealCard
+{
+	repeated int32 cards = 1; //牌列表
+	repeated int32 cardsCount = 2; //各个玩家的牌的数量
+}
+//抓牌
+message GrabCard
+{
+	optional int32 seatId = 1; //座位号
+	optional int64 userId = 2; //userid
+	optional int32 card =  3;//牌
+	repeated mahjong_common.OpGroup opGroups = 4;//操作组(包含操作码)
+	repeated mahjong_common.TingInfo tingInfos = 5;//听牌信息
+}
+//出牌(客户端填3，5字段)
+message OutCard
+{
+	optional int32 seatId = 1; //座位号
+	optional int64 userId = 2; //userid
+	optional int32 card =  3;//牌
+	repeated mahjong_common.OpGroup opGroups = 4;//操作组(包含操作码)
+	optional int64 opCode = 5;//操作码(用户提交的操作吗)
+	repeated int32 opCards = 6;//操作的牌的组合(比如名楼把手牌全部广播出去)
+}
+//操作(用户提交操作也用此消息，只有 3 4 5 三个字段)
+message Operation
+{
+	optional int32 seatId = 1; //座位号
+	optional int64 userId = 2; //userid
+	optional int64 opCode = 3;//操作码
+	optional int32 opCard = 4;//操作的牌(比如碰了三万:0x03)
+	repeated int32 opCards = 5;//操作的牌的组合(比如碰了三万:{0x03,0x03,0x03})
+	optional int32 cardSeatId = 6; //牌的拥有者座位号
+	optional int64 cardUserId = 7; //牌的拥有者userid
+	repeated mahjong_common.OpGroup opGroups = 8;//收到此包者自己可以的操作组合
+	repeated mahjong_common.TingInfo tingInfos = 9;//听牌信息(比如碰了三万,可以听牌)
+	repeated int32 seatIdList = 10; //执行此操作的座位号列表(多人提交相同此字段会赋值，如一炮多响)
+	repeated mahjong_common.SettleInfo settleInfo = 11;
+	optional int64 cardUserOpCode = 12;//操作的牌，是哪里来的：玩家出的牌为0，玩家吃碰杠的牌填写操作码
+	repeated int32 cardUserOpCards = 13;//操作的牌的组合(比如碰了三万:{0x03,0x03,0x03})
+}
+
+//结算记录数据
+message SettleRecordData
+{
+	optional int32 huType = 1;//胡牌类型,DGameConst.HU_TYPE
+	optional int32 huCard = 2;//胡牌牌值
+	repeated int32 losers = 3;//输家的userId数组,自摸的时候,出现多个;
+	optional int32 paoSeatId = 4;//放炮玩家的座位id
+	repeated int32 winners = 5;//赢家的userId数组,一炮多响的时候,出现多个
+}
+
+//实时结算(单独发结算信息，如血流，血战)
+message Settle
+{
+	repeated mahjong_common.OnceSettleMoney settleMoney = 1;//本次结算相关玩家的结算明细
+	optional int32 opCode = 2;//此次结算属于什么操作
+	optional int32 huType = 3;//胡牌类型,DGameConst.HU_TYPE
+	optional int32 huCard = 4;//胡牌牌值
+	repeated int32 huUserId = 5; //胡牌的玩家
+	optional int32 paoSeatId = 6;//放炮玩家的座位id
+
+}
+//游戏结束
+message GameOver
+{
+	repeated mahjong_common.PlayerInfo players = 1;//各个玩家信息和结算信息
+	optional int32 endType = 2; //结束类型(黄:0,放炮:1,自摸:2,抢杠:3)
+	optional int32 paoSeatId = 3; //放炮的座位号
+	repeated Settle allSettles = 4;//牌局内所有的结算信息(血战血流用)
+	optional int32 isOver = 5;	//是否直接结算 血流 血战破产等会提前结束
+}
+
+//重连
+message UserReconnect
+{
+	optional mahjong_common.RoomInfo roomInfo = 1;//房间信息
+	repeated mahjong_common.PlayerInfo players = 2;//玩家(包括自己)
+	optional int32 timePass = 3; //剩余操作时间
+	optional int32 feedBack = 4; //为 0 的时候，表示客户端有操作没有响应，应该弹出操作面板。
+	repeated mahjong_common.OpGroup opGroups = 5;//自己可以的操作组合
+	repeated mahjong_common.TingInfo tingInfos = 6;//听牌信息(如果轮到玩家出牌，并且可以听牌)
+	optional int32 opCard = 7;
+	optional int32 mySeatId = 8;//自己的座位号
+	repeated int32 seatIdList = 9;//操作，出牌，选杠玩家的座位号列表
+	optional int32 currStatus = 10;//当前处于哪种状态(1:出牌，2:操作，3:选杠)
+	optional string extendInfo = 11;//扩展字段(跑钱，定缺，宝牌)
+	repeated SettleRecordData settleData = 12;//结算记录,血战的时候会用到
+	optional string version = 13;//server版本号 
+	optional int32 exVersion = 14;//当前处于哪种状态(1:出牌，2:操作，3:选杠)
+	repeated Settle allSettles = 15;//牌局内所有的结算信息(血战血流用)
+	optional int32 gameMode = 16;//游戏模式，0 普通 1血战 2血流
+	optional string changeData = 17;//换三张模式的数据，在换三张阶段发送
+}
+
+//C2S:用户所取消的操作码
+message UserCancel
+{
+	optional int64 code = 1;//操作码
+}
+
+//S2C:服务器收到包的回包
+message PackageAck
+{
+	optional int64 cmd = 1;//服务器收到的包的cmd
+	optional int32 result = 2;//包处理结果 1成功， -1失败
+	optional string msg = 3;//错误描述
+}
+
+//S2C:用户等待操作(吃要等碰，只发给需要等待的人)
+message UserWaitOperate
+{
+	optional int32 opCard = 1;//等待的牌
+}
+
+//S2C:通知玩家,哪个玩家在选择杠牌(只填1，2字段)
+//C2S:玩家选择的哪种待选杠牌(只填3字段)
+message SelectGangCard
+{
+	optional int32 seatId = 1; //座位号
+	optional int64 userId = 2; //userid
+	optional int32 card = 3;//玩家所选杠牌
+}
+
+//S2C:通知玩家可供选择的杠牌有哪几张
+message GangCards
+{
+	repeated int32 cards = 1;//杠牌
+}
+
+//S2C:杠时，发送的飘杠数据
+message Gang
+{
+	optional int32 seatId = 1; //座位号
+	optional int64 userId = 2; //userid
+	optional int64 opCode = 3;//操作码
+	optional int32 cardSeatId = 4; //牌的拥有者座位号
+	optional int64 cardUserId = 5; //牌的拥有者userid
+	repeated int64 gangMoney = 6;//跟各个玩家之间的杠钱
+}
+
+//S2C:分张
+message FenZhang
+{
+	optional int32 seatId = 1; //座位号
+	optional int64 userId = 2; //userid
+	repeated int32 cards = 3; //分张各个玩家获得的牌，座位号对应
+	repeated mahjong_common.OpGroup opGroups = 4;//收到此包者自己可以的操作组合(只有自摸)
+}
+
+//C2S:玩家提交跑钱; S2C:广播玩家跑钱结果
+message UserPaoQian
+{
+	optional int32 seatId = 1;//座位号
+	optional int64 userId = 2;//userid
+	optional int32 option = 3;//玩家所选择的倍数
+}
+
+//C2S:广播跑钱选项
+message PaoQianOption
+{
+	repeated int32 options = 1;//跑钱的倍数选项
+	repeated int32 limit = 2; //跑钱上次的选项
+}
+
+//C2S:玩家提交定缺; S2C:广播玩家定缺结果
+message UserDingQue
+{
+	optional int32 seatId = 1;//座位号
+	optional int64 userId = 2;//userid
+	optional int32 option = 3;//玩家所选择的缺张
+}
+
+//S2C:广播定缺选项
+message DingQueOption
+{
+	repeated int32 options = 1;//定缺的牌面选项(0,1,2:万,条,筒)
+	repeated int32 suggestion = 2;//各个玩家的建议选项(0,1,2:万,条,筒)
+}
+
+//S2C:广播翻屁股结果
+message FanPiGuOption
+{
+	repeated int32 cards = 1; //翻屁股出来的牌
+}
+
+//C2S:继续游戏还是认输
+message UserBreakUpOption
+{
+	optional int32 seatId = 1;//座位号
+	optional int64 userId = 2;//userid
+	optional int32 isGiveUp = 3;//是否认输(1:认输，0:继续，-1:未决定)
+}
+
+//S2C:广播癞子--server change
+message FixLaizi
+{
+	optional int32 bankSeatId = 1;//庄家位置
+	optional int32 dice1 = 2;//骰子1
+	optional int32 dice2 = 3;//骰子2
+	repeated int32 fanCard = 4;//翻出的牌
+	repeated int32 laizi = 5;//癞子
+}
+//S2C:广播凑庄成功--server change
+message CouZhuang
+{
+	optional int32 card = 1;//凑庄成功的牌
+}
+
+//S2C:广播弃牌--server change
+message FoldCard
+{
+	repeated int32 cards = 1;//弃掉的牌table
+	optional int32 seatId = 2;//弃牌玩家位置	
+}
+
+//S2C:广播等待认输或取钱
+message ToWaitGiveup
+{
+	repeated int32 seatIdList = 1; //执行此操作的座位号列表	
+}
+
+//S2C:补花操作
+message BuHua
+{
+	optional int32 seatId = 1;//座位号
+	repeated int32 huaCards = 2;//玩家当前摆出的所有花牌
+	repeated int32 newCards = 3;//此次替换花牌的新抓的普通牌
+	repeated int32 newHuaCards = 4;//此次新抓的花牌
+}
+//S2C:广播换三张选项
+message ExChangeCardOption
+{
+	repeated int32 cardList = 1;//推荐给玩家能够换三张的牌
+	optional int32 changeType = 2; //换三张的类型，1为逆,2为对，3为顺
+}
+
+//C2S:玩家提交换三张
+message UserExChangeCard
+{
+	optional int32 seatId = 1;//座位号
+	optional int64 userId = 2;//userid
+	repeated int32 cardList = 3;//玩家所选择的牌
+}
+
+//C2S:换三张全部数据,用于录像
+message ExChangeCardAll
+{
+	repeated mahjong_common.ChangeCardResult dataList = 1;
+	optional int32 changeType = 2; //换三张的类型，1为逆,2为对，3为顺
+}
+
+//S2C:同步手牌数据结果
+message SynchronizePlayer
+{
+	optional mahjong_common.PlayerInfo player = 1;//玩家信息,包括出的牌和碰杠的牌
+}
+//C2S:玩家请求同步手牌数据
+message UserSynchronize
+{
+	optional int64 userId = 1; //userid
+}
+
+//S2C:广播买断门玩家
+message MaiDuanMenUser
+{
+	optional int32 seatId = 1;//座位号
+	optional int32 dice1 = 2; //骰子1
+	optional int32 dice2 = 3; //骰子2
+}
+
+
+//C2S:玩家提交买断门; S2C:广播玩家买断门结果
+message MaiDuanMenResult
+{
+	optional int32 seatId = 1;//座位号
+	optional int32 option = 2;//断门的牌面选项:-1为不买;1买
+}
+
+//S2C:摔枪
+message ShuaiQiang
+{
+	optional int32 seatId = 1; //座位号
+	optional int64 userId = 2; //userid
+	optional int32 card1 = 3; //牌
+    optional int32 card2 = 4; //牌
+}
+
+//血战牌局过程中离开
+message BloodWarLeave
+{
+	optional int64 userId = 1; //userid
+}

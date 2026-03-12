@@ -1,0 +1,27 @@
+
+ani_pma_zhuang.png
+size: 458,287
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhuang1
+  rotate: false
+  xy: 323, 48
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+zhuang2
+  rotate: false
+  xy: 323, 152
+  size: 133, 133
+  orig: 133, 133
+  offset: 0, 0
+  index: -1
+zhuang4
+  rotate: true
+  xy: 2, 2
+  size: 283, 319
+  orig: 283, 319
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,83 @@
+
+vipExpression07.png
+size: 1911,244
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+vipExpression0100
+  rotate: false
+  xy: 187, 2
+  size: 174, 240
+  orig: 187, 240
+  offset: 0, 0
+  index: -1
+vipExpression0101
+  rotate: false
+  xy: 535, 2
+  size: 170, 240
+  orig: 187, 240
+  offset: 4, 0
+  index: -1
+vipExpression0102
+  rotate: false
+  xy: 707, 2
+  size: 170, 240
+  orig: 187, 240
+  offset: 4, 0
+  index: -1
+vipExpression0103
+  rotate: false
+  xy: 879, 2
+  size: 170, 240
+  orig: 187, 240
+  offset: 4, 0
+  index: -1
+vipExpression0104
+  rotate: false
+  xy: 1051, 2
+  size: 170, 240
+  orig: 187, 240
+  offset: 4, 0
+  index: -1
+vipExpression0105
+  rotate: false
+  xy: 1223, 2
+  size: 170, 240
+  orig: 187, 240
+  offset: 4, 0
+  index: -1
+vipExpression0106
+  rotate: false
+  xy: 1395, 2
+  size: 170, 240
+  orig: 187, 240
+  offset: 4, 0
+  index: -1
+vipExpression0107
+  rotate: false
+  xy: 1567, 2
+  size: 170, 240
+  orig: 187, 240
+  offset: 4, 0
+  index: -1
+vipExpression0108
+  rotate: false
+  xy: 1739, 2
+  size: 170, 240
+  orig: 187, 240
+  offset: 4, 0
+  index: -1
+vipExpression0109
+  rotate: false
+  xy: 2, 2
+  size: 183, 240
+  orig: 187, 240
+  offset: 4, 0
+  index: -1
+vipExpression0110
+  rotate: false
+  xy: 363, 2
+  size: 170, 240
+  orig: 187, 240
+  offset: 4, 0
+  index: -1

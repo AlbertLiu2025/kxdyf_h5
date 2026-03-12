@@ -1,0 +1,132 @@
+
+ani_pmz_fangpao.png
+size: 1984,368
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fbb0001
+  rotate: false
+  xy: 1878, 66
+  size: 75, 60
+  orig: 198, 169
+  offset: 60, 54
+  index: -1
+fbb0002
+  rotate: true
+  xy: 1803, 13
+  size: 113, 73
+  orig: 198, 169
+  offset: 41, 48
+  index: -1
+fbb0003
+  rotate: false
+  xy: 1797, 245
+  size: 181, 121
+  orig: 198, 169
+  offset: 8, 23
+  index: -1
+fbb0004
+  rotate: false
+  xy: 1402, 211
+  size: 193, 155
+  orig: 198, 169
+  offset: 1, 6
+  index: -1
+fbb0005
+  rotate: true
+  xy: 1662, 27
+  size: 192, 139
+  orig: 198, 169
+  offset: 2, 15
+  index: -1
+fbb0006
+  rotate: false
+  xy: 1008, 197
+  size: 193, 169
+  orig: 198, 169
+  offset: 1, 0
+  index: -1
+fbb0007
+  rotate: false
+  xy: 1203, 207
+  size: 197, 159
+  orig: 198, 169
+  offset: 0, 5
+  index: -1
+fbb0008
+  rotate: true
+  xy: 1510, 13
+  size: 196, 150
+  orig: 198, 169
+  offset: 0, 9
+  index: -1
+fbb0009
+  rotate: false
+  xy: 1597, 221
+  size: 198, 145
+  orig: 198, 169
+  offset: 0, 11
+  index: -1
+fbb0010
+  rotate: false
+  xy: 1803, 128
+  size: 179, 115
+  orig: 198, 169
+  offset: 9, 27
+  index: -1
+fp0001
+  rotate: true
+  xy: 2, 8
+  size: 164, 503
+  orig: 194, 503
+  offset: 15, 0
+  index: -1
+fp0007
+  rotate: true
+  xy: 2, 8
+  size: 164, 503
+  orig: 194, 503
+  offset: 15, 0
+  index: -1
+fp0008
+  rotate: true
+  xy: 2, 8
+  size: 164, 503
+  orig: 194, 503
+  offset: 15, 0
+  index: -1
+fp0002
+  rotate: true
+  xy: 2, 174
+  size: 192, 501
+  orig: 194, 503
+  offset: 1, 1
+  index: -1
+fp0005
+  rotate: true
+  xy: 2, 174
+  size: 192, 501
+  orig: 194, 503
+  offset: 1, 1
+  index: -1
+fp0003
+  rotate: true
+  xy: 505, 194
+  size: 172, 501
+  orig: 194, 503
+  offset: 22, 2
+  index: -1
+fp0004
+  rotate: true
+  xy: 507, 34
+  size: 158, 502
+  orig: 194, 503
+  offset: 22, 1
+  index: -1
+fp0006
+  rotate: true
+  xy: 1011, 2
+  size: 193, 497
+  orig: 194, 503
+  offset: 0, 4
+  index: -1

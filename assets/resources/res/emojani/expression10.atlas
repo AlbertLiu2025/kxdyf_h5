@@ -1,0 +1,20 @@
+
+expression10.png
+size: 177,143
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+f1
+  rotate: false
+  xy: 2, 2
+  size: 139, 139
+  orig: 169, 169
+  offset: 15, 15
+  index: -1
+s1
+  rotate: false
+  xy: 143, 109
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1

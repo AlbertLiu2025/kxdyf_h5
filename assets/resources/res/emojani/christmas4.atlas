@@ -1,0 +1,27 @@
+
+christmas4.png
+size: 169,121
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xren1
+  rotate: false
+  xy: 2, 2
+  size: 123, 117
+  orig: 123, 117
+  offset: 0, 0
+  index: -1
+xren2
+  rotate: true
+  xy: 127, 10
+  size: 58, 27
+  orig: 58, 27
+  offset: 0, 0
+  index: -1
+xren3
+  rotate: true
+  xy: 127, 70
+  size: 49, 40
+  orig: 49, 40
+  offset: 0, 0
+  index: -1

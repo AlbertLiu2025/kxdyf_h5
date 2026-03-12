@@ -1,0 +1,19 @@
+package mahjong_region;
+
+message UserPaoQian
+{
+	optional int32 seatId = 1;//座位号
+	optional int64 userId = 2;//userid
+	optional int32 option = 3;//玩家所选择的倍数
+}
+
+message PaoQianOption
+{
+	repeated int32 options = 1;//跑钱的倍数选项
+}
+message quanfengInfo
+{
+	optional int32 quan = 1;
+	optional int32 ju = 2;
+	optional int32 fanLimit = 3;
+}

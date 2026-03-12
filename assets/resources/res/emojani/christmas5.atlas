@@ -1,0 +1,55 @@
+
+christmas5.png
+size: 158,133
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sdc1
+  rotate: false
+  xy: 2, 31
+  size: 81, 100
+  orig: 81, 100
+  offset: 0, 0
+  index: -1
+sdc2
+  rotate: false
+  xy: 132, 41
+  size: 24, 13
+  orig: 24, 13
+  offset: 0, 0
+  index: -1
+sdc3
+  rotate: true
+  xy: 132, 93
+  size: 38, 21
+  orig: 39, 21
+  offset: 1, 0
+  index: -1
+sdc4
+  rotate: false
+  xy: 2, 2
+  size: 45, 27
+  orig: 45, 28
+  offset: 0, 1
+  index: -1
+sdc6
+  rotate: false
+  xy: 85, 6
+  size: 45, 125
+  orig: 45, 128
+  offset: 0, 3
+  index: -1
+sdc7
+  rotate: false
+  xy: 132, 56
+  size: 24, 35
+  orig: 24, 35
+  offset: 0, 0
+  index: -1
+sdc8
+  rotate: true
+  xy: 49, 3
+  size: 26, 33
+  orig: 26, 33
+  offset: 0, 0
+  index: -1

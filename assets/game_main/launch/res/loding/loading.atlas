@@ -1,0 +1,153 @@
+
+loading.png
+size: 651,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+f
+  rotate: false
+  xy: 271, 12
+  size: 32, 34
+  orig: 32, 34
+  offset: 0, 0
+  index: -1
+logo_02
+  rotate: true
+  xy: 455, 5
+  size: 55, 54
+  orig: 55, 54
+  offset: 0, 0
+  index: -1
+logo_02_y
+  rotate: true
+  xy: 388, 62
+  size: 80, 54
+  orig: 82, 54
+  offset: 1, 0
+  index: -1
+logo_B1
+  rotate: true
+  xy: 385, 5
+  size: 55, 68
+  orig: 55, 68
+  offset: 0, 0
+  index: -1
+logo_B1_y
+  rotate: true
+  xy: 318, 62
+  size: 80, 68
+  orig: 82, 68
+  offset: 1, 0
+  index: -1
+logo_BT1
+  rotate: false
+  xy: 0, 4
+  size: 113, 138
+  orig: 128, 152
+  offset: 9, 7
+  index: -1
+logo_BT1_y2
+  rotate: false
+  xy: 115, 5
+  size: 121, 137
+  orig: 140, 152
+  offset: 11, 8
+  index: -1
+logo_a4
+  rotate: true
+  xy: 511, 5
+  size: 55, 54
+  orig: 55, 54
+  offset: 0, 0
+  index: -1
+logo_a4_y
+  rotate: true
+  xy: 444, 62
+  size: 80, 54
+  orig: 82, 54
+  offset: 1, 0
+  index: -1
+logo_a5
+  rotate: true
+  xy: 567, 11
+  size: 55, 54
+  orig: 55, 54
+  offset: 0, 0
+  index: -1
+logo_a5_y
+  rotate: true
+  xy: 500, 62
+  size: 80, 54
+  orig: 82, 54
+  offset: 1, 0
+  index: -1
+logo_y3
+  rotate: true
+  xy: 305, 0
+  size: 55, 78
+  orig: 55, 78
+  offset: 0, 0
+  index: -1
+logo_y3_y
+  rotate: false
+  xy: 238, 48
+  size: 55, 94
+  orig: 55, 95
+  offset: 0, 0
+  index: -1
+logo_z1
+  rotate: true
+  xy: 589, 68
+  size: 74, 24
+  orig: 74, 25
+  offset: 0, 0
+  index: -1
+logo_z2
+  rotate: true
+  xy: 589, 68
+  size: 74, 24
+  orig: 74, 25
+  offset: 0, 0
+  index: -1
+logo_z1_y
+  rotate: true
+  xy: 295, 57
+  size: 85, 21
+  orig: 85, 22
+  offset: 0, 0
+  index: -1
+logo_z2_1
+  rotate: false
+  xy: 238, 3
+  size: 31, 43
+  orig: 31, 43
+  offset: 0, 0
+  index: -1
+logo_z2_2
+  rotate: false
+  xy: 556, 68
+  size: 31, 74
+  orig: 31, 74
+  offset: 0, 0
+  index: -1
+m
+  rotate: false
+  xy: 615, 108
+  size: 30, 34
+  orig: 30, 34
+  offset: 0, 0
+  index: -1
+t
+  rotate: false
+  xy: 615, 74
+  size: 26, 32
+  orig: 26, 32
+  offset: 0, 0
+  index: -1
+x
+  rotate: true
+  xy: 623, 42
+  size: 30, 28
+  orig: 30, 28
+  offset: 0, 0
+  index: -1

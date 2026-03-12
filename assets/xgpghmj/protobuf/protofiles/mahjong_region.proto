@@ -1,0 +1,25 @@
+package mahjong_region;
+
+message UserPaoQian
+{
+	optional int32 seatId = 1;//座位号
+	optional int64 userId = 2;//userid
+	optional int32 option = 3;//玩家所选择的倍数
+}
+
+message PaoQianOption
+{
+	repeated int32 options = 1;//跑钱的倍数选项
+}
+message DoubleCards
+{
+	optional int32 banker = 1;//庄家位置
+	repeated int32 doubleCards = 2;
+	repeated int32 winners = 3;
+	repeated int32 zhongmaCards = 4;
+	optional int32 nBlood = 5;//是否血战
+}
+message jiangmalimit
+{
+	optional int32 limit = 1;
+}

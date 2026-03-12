@@ -1,0 +1,48 @@
+
+ani_pmz1.png
+size: 873,107
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gang
+  rotate: true
+  xy: 512, 10
+  size: 95, 92
+  orig: 96, 93
+  offset: 1, 1
+  index: -1
+hu
+  rotate: true
+  xy: 606, 12
+  size: 93, 92
+  orig: 93, 93
+  offset: 0, 1
+  index: -1
+peng
+  rotate: true
+  xy: 416, 10
+  size: 95, 94
+  orig: 97, 95
+  offset: 1, 1
+  index: -1
+start1
+  rotate: false
+  xy: 2, 2
+  size: 205, 103
+  orig: 205, 103
+  offset: 0, 0
+  index: -1
+start2
+  rotate: false
+  xy: 209, 4
+  size: 205, 101
+  orig: 205, 101
+  offset: 0, 0
+  index: -1
+zimo
+  rotate: false
+  xy: 700, 13
+  size: 171, 92
+  orig: 171, 92
+  offset: 0, 0
+  index: -1

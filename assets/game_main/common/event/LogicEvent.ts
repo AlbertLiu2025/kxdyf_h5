@@ -1,0 +1,80 @@
+﻿
+export enum LogicEvent {
+    EVENT_TEST,
+    LOGIN_REGISTER,// 注册
+    LOGIN_GUEST,// 游客登录
+    LOGIN_GET_CHECK_CODE,// 获取验证码 
+    LOGIN_SEND_CODE_RESULT,// 发送验证码 结果
+    LOGIN_SIGN_IN,// 登录 
+    LOGIN_FB_SIGN_IN,// FB登录 
+    LOGIN_GOOGLE_SIGN_IN,// 谷歌登录
+    LOGIN_APPLE_SIGN_IN, //苹果登录
+    LOGIN_FOX_SIGN_IN, //小狐狸登录
+    LOGIN_FORGET_PASSWORD,// 忘记密码   
+    LOGIN_CHANGE_NAME_AND_ENTER,// 修改名字并进入游戏
+    LOGIN_SUCCESS,// 登录成功
+    LOGIN_FAIL,// 登录失败
+    LOGIN_SHOW_PHONE_OR_EMAIL,// 展示区号或者邮件列表
+    LOGIN_LOGOUT,//登出
+    FIND_PASSWORD_SUCCESS,//找回密码成功
+    CHANGE_NAME_SUCCESS,//修改名字性别成功
+    UPDATE_USER_MONEY,//更新用户金钱
+    UPDATE_USER_INFO,//更新用户昵称、性别等
+    CHAT_RECEIVE,
+    FACE_RECEIVE,
+    WINDOW_RESIZE,
+    SOCKET_RECV_MSG,
+    CHAT_SEND,
+
+    TOP_HEAD_CLICK,
+
+    TEXAS_HISTORY_NEWBID,// 
+    TEXAS_HISTORY_PARAMS,// 牌局记录
+    TEXAS_HISTORY_LOADED,// 牌局记录加载并解析完成
+    XCRASH_SHOW_START_COUNT, //起始点显示人数
+
+    PROFILE_ROOMUSER_NOTIFY,// 房间玩家信息
+    PROFILE_USERINFO_NOTIFY,
+
+    //大厅
+    HALL_GAMESCONFIG_CALLBACK,// 获取大厅接口回调
+    HALL_UPDATE_QUICK_VIEW,
+    HALL_UPDATE_NORMAL_LIST,
+    HALL_UPDATE_GAME_BROADCAST,
+    HALL_REQUEST_GAME_BROADCAST,
+    HALL_PULL_REFRESH,//下拉刷新
+    HALL_HIDE_PROGRESS,
+    HALL_SHOW_PROGRESS,
+
+
+
+    //小喇叭
+    TRUMPET_SOCKET_LOGIN,//小喇叭登录
+    TRUMPET_SOCKET_RECEIVE_MSG,//小喇叭回包解析
+
+
+
+    //场景切换
+    SCENE_TRANSFER_PARAMS,//切场景传参
+    ENTER_ROOM,//进入房间
+    ENTER_GAME_SLOT,//进老虎机
+    ENTER_HALL,
+    ENTER_XCRASH,
+    LOGIN_OUT,
+    USER_MONEY_UPDATE,
+
+    SHOP_CREATE_ORDER, // 商城下单
+
+    ENTER_ROOM_TEMP,
+
+    REFRESH_MATCH_LIST, //刷新比赛列表
+
+    SIZE_REFRSH,//刷新桌子
+    SIZE_REFRSH_GAME,
+
+    // HALL_MATCH_GET_SPONSOR_LIST, //比赛列表
+
+    HALL_GO_PAG,//跳转page
+
+    GET_MATCH_LIST_SUSSESS, //获取比赛列表成功
+}

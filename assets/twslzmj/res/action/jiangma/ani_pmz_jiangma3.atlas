@@ -1,0 +1,27 @@
+
+ani_pmz_jiangma3.png
+size: 282,86
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bm
+  rotate: true
+  xy: 121, 14
+  size: 70, 103
+  orig: 70, 103
+  offset: 0, 0
+  index: -1
+mza
+  rotate: false
+  xy: 226, 12
+  size: 54, 72
+  orig: 54, 72
+  offset: 0, 0
+  index: -1
+sp
+  rotate: true
+  xy: 2, 2
+  size: 82, 117
+  orig: 82, 117
+  offset: 0, 0
+  index: -1

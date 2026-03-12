@@ -1,0 +1,55 @@
+
+expression13.png
+size: 178,295
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a0005
+  rotate: true
+  xy: 132, 204
+  size: 89, 32
+  orig: 89, 47
+  offset: 0, 15
+  index: -1
+fa0001
+  rotate: false
+  xy: 2, 64
+  size: 109, 105
+  orig: 109, 105
+  offset: 0, 0
+  index: -1
+k0001
+  rotate: false
+  xy: 116, 100
+  size: 60, 102
+  orig: 60, 151
+  offset: 0, 26
+  index: -1
+k0003
+  rotate: true
+  xy: 2, 2
+  size: 60, 81
+  orig: 60, 151
+  offset: 0, 47
+  index: -1
+k0005
+  rotate: false
+  xy: 113, 2
+  size: 60, 96
+  orig: 60, 151
+  offset: 0, 32
+  index: -1
+k0008
+  rotate: true
+  xy: 2, 171
+  size: 60, 112
+  orig: 60, 151
+  offset: 0, 16
+  index: -1
+k0009
+  rotate: true
+  xy: 2, 233
+  size: 60, 128
+  orig: 60, 151
+  offset: 0, 0
+  index: -1

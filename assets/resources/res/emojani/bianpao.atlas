@@ -1,0 +1,83 @@
+
+bianpao.png
+size: 268,238
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bianp1
+  rotate: false
+  xy: 2, 106
+  size: 171, 130
+  orig: 171, 130
+  offset: 0, 0
+  index: -1
+bianp10
+  rotate: false
+  xy: 2, 2
+  size: 135, 102
+  orig: 135, 102
+  offset: 0, 0
+  index: -1
+bianp11
+  rotate: false
+  xy: 253, 134
+  size: 12, 24
+  orig: 12, 24
+  offset: 0, 0
+  index: -1
+bianp2
+  rotate: false
+  xy: 175, 148
+  size: 32, 29
+  orig: 32, 29
+  offset: 0, 0
+  index: -1
+bianp3
+  rotate: false
+  xy: 175, 121
+  size: 28, 25
+  orig: 28, 25
+  offset: 0, 0
+  index: -1
+bianp4
+  rotate: false
+  xy: 175, 179
+  size: 57, 57
+  orig: 57, 57
+  offset: 0, 0
+  index: -1
+bianp5
+  rotate: true
+  xy: 234, 199
+  size: 37, 32
+  orig: 38, 33
+  offset: 1, 0
+  index: -1
+bianp6
+  rotate: false
+  xy: 234, 160
+  size: 31, 37
+  orig: 31, 37
+  offset: 0, 0
+  index: -1
+bianp7
+  rotate: false
+  xy: 209, 144
+  size: 16, 33
+  orig: 16, 34
+  offset: 0, 1
+  index: -1
+bianp8
+  rotate: false
+  xy: 227, 134
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+bianp9
+  rotate: false
+  xy: 139, 5
+  size: 125, 99
+  orig: 125, 99
+  offset: 0, 0
+  index: -1

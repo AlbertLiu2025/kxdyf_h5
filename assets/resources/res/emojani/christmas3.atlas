@@ -1,0 +1,20 @@
+
+christmas3.png
+size: 215,122
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xlu1
+  rotate: true
+  xy: 2, 2
+  size: 118, 145
+  orig: 118, 145
+  offset: 0, 0
+  index: -1
+xlu2
+  rotate: true
+  xy: 149, 55
+  size: 65, 64
+  orig: 65, 64
+  offset: 0, 0
+  index: -1

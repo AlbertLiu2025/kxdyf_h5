@@ -1,0 +1,8 @@
+{
+  "imports": {
+    "common/": "./assets/game_main/common/",
+    "framework/": "./assets/game_main/framework/",
+    "modules/": "./assets/game_main/modules/",
+    "extension/": "./assets/game_main/framework/extension/"
+  }
+}

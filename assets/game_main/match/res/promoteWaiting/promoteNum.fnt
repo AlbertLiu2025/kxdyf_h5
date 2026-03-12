@@ -1,0 +1,15 @@
+info face="face" size=72
+common lineHeight=72 scaleW=228 scaleH=220 pages=1
+page id=0 file="promoteNum.png"
+chars count=11
+char id=48 x=0 y=0 width=44 height=72 xoffset=0 yoffset=0 xadvance=44 page=0 chnl=15
+char id=49 x=46 y=0 width=44 height=72 xoffset=0 yoffset=0 xadvance=44 page=0 chnl=15
+char id=50 x=92 y=0 width=44 height=72 xoffset=0 yoffset=0 xadvance=44 page=0 chnl=15
+char id=51 x=138 y=0 width=44 height=72 xoffset=0 yoffset=0 xadvance=44 page=0 chnl=15
+char id=52 x=0 y=74 width=44 height=72 xoffset=0 yoffset=0 xadvance=44 page=0 chnl=15
+char id=53 x=46 y=74 width=44 height=72 xoffset=0 yoffset=0 xadvance=44 page=0 chnl=15
+char id=54 x=92 y=74 width=44 height=72 xoffset=0 yoffset=0 xadvance=44 page=0 chnl=15
+char id=55 x=138 y=74 width=44 height=72 xoffset=0 yoffset=0 xadvance=44 page=0 chnl=15
+char id=56 x=184 y=0 width=44 height=72 xoffset=0 yoffset=0 xadvance=44 page=0 chnl=15
+char id=57 x=184 y=74 width=44 height=72 xoffset=0 yoffset=0 xadvance=44 page=0 chnl=15
+char id=115 x=0 y=148 width=44 height=72 xoffset=0 yoffset=0 xadvance=44 page=0 chnl=15

@@ -1,0 +1,83 @@
+
+christmas1.png
+size: 511,194
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+christmas
+  rotate: false
+  xy: 2, 2
+  size: 278, 190
+  orig: 1280, 720
+  offset: 498, 255
+  index: -1
+sd1
+  rotate: true
+  xy: 438, 36
+  size: 24, 54
+  orig: 24, 54
+  offset: 0, 0
+  index: -1
+sd2
+  rotate: true
+  xy: 372, 11
+  size: 34, 38
+  orig: 34, 38
+  offset: 0, 0
+  index: -1
+sd3
+  rotate: false
+  xy: 438, 121
+  size: 71, 71
+  orig: 71, 71
+  offset: 0, 0
+  index: -1
+sd4
+  rotate: true
+  xy: 438, 62
+  size: 57, 50
+  orig: 57, 50
+  offset: 0, 0
+  index: -1
+sd5
+  rotate: true
+  xy: 326, 9
+  size: 36, 44
+  orig: 36, 44
+  offset: 0, 0
+  index: -1
+sd6
+  rotate: true
+  xy: 282, 4
+  size: 41, 42
+  orig: 41, 42
+  offset: 0, 0
+  index: -1
+sd7
+  rotate: false
+  xy: 437, 9
+  size: 33, 25
+  orig: 33, 25
+  offset: 0, 0
+  index: -1
+sd8
+  rotate: true
+  xy: 490, 95
+  size: 24, 17
+  orig: 24, 17
+  offset: 0, 0
+  index: -1
+slice10_10.png
+  rotate: false
+  xy: 412, 22
+  size: 23, 23
+  orig: 23, 23
+  offset: 0, 0
+  index: -1
+slice11
+  rotate: true
+  xy: 282, 47
+  size: 145, 154
+  orig: 145, 154
+  offset: 0, 0
+  index: -1
